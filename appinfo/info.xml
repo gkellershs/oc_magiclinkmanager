@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<info>
+    <id>oc_magiclinkmanager</id>
+    <name>MagicLinkManager</name>
+    <summary>Magic links for passwordless sign-in of existing ownCloud users.</summary>
+    <description>
+        Signing identity repository entry for the app oc_magiclinkmanager. The real
+        app is developed at https://git.georg-keller.de/administrator/oc_magiclinkmanager.
+    </description>
+    <version>0.1.0</version>
+    <licence>agpl</licence>
+    <author>MagicLinkManager Contributors</author>
+    <namespace>MagicLinkManager</namespace>
+    <category>security</category>
+    <website>https://git.georg-keller.de/administrator/oc_magiclinkmanager</website>
+    <dependencies>
+        <owncloud min-version="11.0" max-version="11.99"/>
+    </dependencies>
+</info>
